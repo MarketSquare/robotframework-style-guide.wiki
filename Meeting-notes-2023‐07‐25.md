@@ -1,5 +1,3 @@
-# Meeting notes
-
 Since we didn't put any notes before and we had some feedback that we don't register our meetings, Kelby came up with a template, currently in a branch of his, but we gonna use that already anyway, this is the result of that for this meeting.
 
 Decided to store the meeting notes in the wiki.
