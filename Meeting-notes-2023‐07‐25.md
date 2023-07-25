@@ -19,7 +19,7 @@ Decided to store the meeting notes in the wiki.
 So priority for new issues to refine:
 `#19` - `#16` - `#14`
 
-**Action**: Please look at the issues, put your thoughts on those issues as comments.
+**Action**: Please look at the issues `#16` and `#14` and put your refinement ideas on those issues as comments.
 
 ## Issues Next Sessions
 - Discuss the issue list and see what still makes sense or needs to be removed.
