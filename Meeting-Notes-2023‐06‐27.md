@@ -1,13 +1,11 @@
-# Meeting Notes 2023-06-27
-
-## Guido Demmenie
+# Guido Demmenie
 
 Decision: Keeping current structure
 Decision: Use Slack more to discuss things instead of waiting till the next meeting.
 with markdown we use the VSCode plugin Markdownlint (davidanson.vscode-markdownlint) for consistent formatting.
 The timelines of the userguide are towards the end of the year so for now we can still reference it.
 
-## Mateusz Nojek
+# Mateusz Nojek
 
 - There will be a technical writer rewriting the user guide (will probably start working by the end of the year)
 - Technical writing will most probably get paid for the work
