@@ -1,6 +1,6 @@
 # Meeting Notes 2023-06-27
 
-## Guide Demmenie
+## Guido Demmenie
 
 Decision: Keeping current structure
 Decision: Use Slack more to discuss things instead of waiting till the next meeting.
