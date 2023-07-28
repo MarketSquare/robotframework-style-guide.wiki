@@ -1,0 +1,1 @@
+https://github.com/MarketSquare/robotframework-style-guide/issues
