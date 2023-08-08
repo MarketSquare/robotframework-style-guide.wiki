@@ -2,7 +2,7 @@
 
 ## General Greeting
 
-Presetn:
+Present:
 
 Guido, Miikka
 
