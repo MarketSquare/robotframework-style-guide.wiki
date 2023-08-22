@@ -16,7 +16,7 @@ We revived last meeting notes.
 
 ## Review Active issues and Status
 
-Started to merge PR #28. 
+Started to merge PR #28.
 
 ## Discuss issues for next meeting
 -
