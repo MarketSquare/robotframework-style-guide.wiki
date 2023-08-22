@@ -12,7 +12,7 @@ Kelby
 
 ## Review last meeting notes
 
-We revived last 2 meeting notes.
+We reviewed last 2 meeting notes.
 
 ## Review Active issues and Status
 
@@ -34,5 +34,7 @@ We revived last 2 meeting notes.
 Discuss PR #27 and make suggested changes for Keywords
 
 ## Close meeting
+
+Where to post style guide questions to the masses: Slack=General, and possible forum
 
 
