@@ -27,10 +27,11 @@ We revived last 2 meeting notes.
 - Grooming Issues
 - Use RF Guides to identify a page style (Homework)
 - Merge PR #27
+- Line continuation for Test cases next
 
 ## Open Work Time
 
-Please check the prev
+Discuss PR #27 and make suggested changes for Keywords
 
 ## Close meeting
 
