@@ -12,16 +12,15 @@ Kelby
 
 ## Review last meeting notes
 
-
+done.
 
 ## Review Active issues and Status
 
 - Guido out for next meeting
-
-
+- Kelby still working Variables
+- Manana working through next part Arguments Line continuation Test cases
 
 ## Discuss issues for next meeting
-
 
 - PR for Variable Rules
 - Grooming Issues
