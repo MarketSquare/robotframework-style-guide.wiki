@@ -24,6 +24,7 @@ done.
 
 - PR for Variable Rules
 - Use RF Guides to identify a page style (Homework) https://github.com/MarketSquare/robotframework-style-guide/issues/29
+- Propose a Clean Code workshop for Robocon with help from Robotidy and Robocop devs
 
 ## Open Work Time
 * ran through list of issues- closed a few done items, filled out details to at least make a good starting point
