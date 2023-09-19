@@ -4,7 +4,7 @@
 
 Present:
 
-Kelby
+Kelby, Mannana
 
 ## Elect a note taker
 
