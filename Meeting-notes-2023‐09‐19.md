@@ -4,7 +4,7 @@
 
 Present:
 
-Kelby, Mannana
+Kelby, Manana
 
 ## Elect a note taker
 
@@ -28,11 +28,10 @@ Done.
 > * Pull in Robotidy and Robocop devs?
 > * Coordinate who is going to be in Helsinki for Robocon
 > * Wait for Guido to come back from vacation
-
-
-
+* Kelby Recommendation for style guide style: https://docs.robotframework.org/docs/testcase_styles/datadriven
 
 ## Open Work Time
 
+* Line continuation arguments Test Cases (Manana)
 
 ## Close meeting
