@@ -33,5 +33,11 @@ Done.
 ## Open Work Time
 
 * Line continuation arguments Test Cases (Manana)
+> * Worked through different line continuation versions, liked V1 and V3, not so much V2. Will update branch
+> * Wondered about when keyword returns to a value (i.e. Create Dictionary Create List, etc ...)
+> * Run Keywords handled by different issue
+* Kelby to submit issue for organization of style document content based on scope to subject matter.
+
 
 ## Close meeting
+Manana battery running low, but we accomplished a few items. Yay!
