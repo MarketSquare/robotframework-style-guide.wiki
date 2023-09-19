@@ -12,12 +12,23 @@ Kelby
 
 ## Review last meeting notes
 
-
+Done.
 
 ## Review Active issues and Status
 
+* Kelby Still working on Variables, but had a discussion about using equals sign.
+* Mannana updated their Branch for Arguments
+* Adopt a style for the style guide (ongoing)
+* Workshop talk: Submission deadline: 22nd October 2023 at 11:59 PM.
 
 ## Discuss issues for next meeting
+
+* Workshop: Clean code and the Style Guide
+> Tie the release of style guide 1.0 to the workshop
+> Pull in Robotidy and Robocop devs?
+> Coordinate who is going to be in Helsinki for Robocon
+> Wait for Guido to come back from vacation
+
 
 
 
