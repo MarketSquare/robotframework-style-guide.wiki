@@ -24,10 +24,10 @@ Done.
 ## Discuss issues for next meeting
 
 * Workshop: Clean code and the Style Guide
-> Tie the release of style guide 1.0 to the workshop 
-> Pull in Robotidy and Robocop devs? 
-> Coordinate who is going to be in Helsinki for Robocon 
-> Wait for Guido to come back from vacation 
+> * Tie the release of style guide 1.0 to the workshop
+> * Pull in Robotidy and Robocop devs?
+> * Coordinate who is going to be in Helsinki for Robocon
+> * Wait for Guido to come back from vacation
 
 
 
