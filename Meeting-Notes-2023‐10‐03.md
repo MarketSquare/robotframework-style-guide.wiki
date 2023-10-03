@@ -25,6 +25,7 @@ Done.
 ## Discuss issues for next meeting
 
 Kelby- Draft Talk https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-TALK-Robocon-2024
+
 Manana- Draft Tutorial
 
 ## Open Work Time
