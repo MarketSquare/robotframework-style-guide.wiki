@@ -12,26 +12,32 @@ Kelby
 
 ## Review last meeting notes
 
-
+Done.
 
 ## Review Active issues and Status
 
-* Kelby Still working on Variables, but had a discussion about using equals sign.
-* Mannana updated their Branch for Arguments
+* Review progress with Robot Framework Board (November?)
+* Kelby Still working on Variables, possibly found a bug in RF about attributes.
 * Adopt a style for the style guide (ongoing)
-* Workshop talk: Submission deadline: 22nd October 2023 at 11:59 PM.
+* Kelby Recommendation for style guide style: https://docs.robotframework.org/docs/testcase_styles/datadriven
 
 ## Discuss issues for next meeting
 
-* Workshop: Clean code and the Style Guide
-> * Tie the release of style guide 1.0 to the workshop
-> * Pull in Robotidy and Robocop devs?
-> * Coordinate who is going to be in Helsinki for Robocon
-> * Wait for Guido to come back from vacation
-* Kelby Recommendation for style guide style: https://docs.robotframework.org/docs/testcase_styles/datadriven
+
 
 ## Open Work Time
-
+* Workshop: Clean code and the Style Guide
+> * Workshop talk: Submission deadline: 22nd October 2023 at 11:59 PM.
+> * Tie the release of style guide 1.0
+> * Talk (15-25 minutes)
+* > > Introduce the guide
+* > > call for volunteers from the community
+* > > bring in more participation
+* > > value add
+* > > offer opinions about style
+> * Tutorial (2 Hour) - How to use the style guide/ improve project's code readability
+> * Pull in Robotidy and Robocop devs? Mateusz & Bartlomiej for configuration questions.
+> * Coordinate who is going to be in Helsinki for Robocon
 
 ## Close meeting
 
