@@ -25,10 +25,10 @@ Done.
 ## Discuss issues for next meeting
 
 * Kelby- Draft Talk 
-- https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-TALK-Robocon-2024
+[Talk](https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-TALK-Robocon-2024)
 
 * Manana- Draft Tutorial
-- https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-Tutorial-Robocon-2024
+[Tutorial](https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-Tutorial-Robocon-2024)
 
 ## Open Work Time
 * Workshop: Clean code and the Style Guide
