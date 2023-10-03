@@ -20,14 +20,13 @@ Done.
 * Kelby Still working on Variables, possibly found a bug in RF about attributes.
 * Adopt a style for the style guide (ongoing)
 * Kelby Recommendation for style guide style: https://docs.robotframework.org/docs/testcase_styles/datadriven
+* Really liked Manana's line continuation style check in
 
 ## Discuss issues for next meeting
 
-
-
 ## Open Work Time
 * Workshop: Clean code and the Style Guide
-> * Workshop talk: Submission deadline: 22nd October 2023 at 11:59 PM.
+> * Submission deadline: 22nd October 2023 at 11:59 PM.
 > * Tie the release of style guide 1.0
 > * Talk (15-25 minutes)
 > > * Introduce the guide
@@ -35,10 +34,10 @@ Done.
 > > * bring in more participation
 > > * value add
 > > * offer opinions about style- channels in slack
+> > * Clean Code channel, use it!
 > * Tutorial (2 Hour) - How to use the style guide/ improve project's code readability
 > * Pull in Robotidy and Robocop devs? Mateusz & Bartlomiej for configuration questions.
 > * Coordinate who is going to be in Helsinki for Robocon
-* Clean Code channel, use it!
 
 ## Close meeting
 
