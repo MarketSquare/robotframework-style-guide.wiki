@@ -12,7 +12,7 @@ Kelby
 
 ## Review last meeting notes
 
-Done.
+
 
 ## Review Active issues and Status
 
