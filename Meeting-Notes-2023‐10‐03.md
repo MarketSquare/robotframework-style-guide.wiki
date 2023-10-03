@@ -26,7 +26,7 @@ Done.
 
 Kelby- Draft Talk
 Manana- Draft Tutorial
-Post drafts in the channel? Or 
+[Post drafts in the channel? Or ](https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-TALK-Robocon-2024)
 
 ## Open Work Time
 * Workshop: Clean code and the Style Guide
