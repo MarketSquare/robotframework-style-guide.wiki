@@ -24,6 +24,10 @@ Done.
 
 ## Discuss issues for next meeting
 
+Kelby- Draft Talk
+Manana- Draft Tutorial
+Post drafts in the channel? Or 
+
 ## Open Work Time
 * Workshop: Clean code and the Style Guide
 > * Submission deadline: 22nd October 2023 at 11:59 PM.
