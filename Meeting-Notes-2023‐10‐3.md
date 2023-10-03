@@ -30,11 +30,11 @@ Done.
 > * Workshop talk: Submission deadline: 22nd October 2023 at 11:59 PM.
 > * Tie the release of style guide 1.0
 > * Talk (15-25 minutes)
-* > > Introduce the guide
-* > > call for volunteers from the community
-* > > bring in more participation
-* > > value add
-* > > offer opinions about style
+> > * Introduce the guide
+> > * call for volunteers from the community
+> > * bring in more participation
+> > * value add
+> > * offer opinions about style
 > * Tutorial (2 Hour) - How to use the style guide/ improve project's code readability
 > * Pull in Robotidy and Robocop devs? Mateusz & Bartlomiej for configuration questions.
 > * Coordinate who is going to be in Helsinki for Robocon
