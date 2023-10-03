@@ -34,10 +34,11 @@ Done.
 > > * call for volunteers from the community
 > > * bring in more participation
 > > * value add
-> > * offer opinions about style
+> > * offer opinions about style- channels in slack
 > * Tutorial (2 Hour) - How to use the style guide/ improve project's code readability
 > * Pull in Robotidy and Robocop devs? Mateusz & Bartlomiej for configuration questions.
 > * Coordinate who is going to be in Helsinki for Robocon
+* Clean Code channel, use it!
 
 ## Close meeting
 
