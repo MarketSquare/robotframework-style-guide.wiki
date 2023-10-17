@@ -1,12 +1,12 @@
-Goal
+# Goal
 
 Get Attendees start the discussion on code quality in their respective teams.
 
-Message
+# Message
 
 Seniority is no requirement to start thinking and talking about code quality
 
-Context
+#Context
 
 We all want to write maintainable TA code
 
@@ -14,41 +14,41 @@ Robotframework provides a lot of freedom which is awesome, but also provides for
 
 Many TA-engineers come from a background of functional testing and do not have a background in software development.
 
-Story
+#Story
 
 Code Quality is maintained at different levels:
 
-Ordering of your code (architecture)
+* Ordering of your code (architecture)
 
-Where should your code be written
+* Where should your code be written
 
-( How does it link our intend to the technique )
+* ( How does it link our intend to the technique )
 
-Actual written code (conventions)
+* Actual written code (conventions)
 
-How should your code be written
+* How should your code be written
 
 We focus on the second. (should we even mention the first?)
 
-How do we decide to write our code:
+1. How do we decide to write our code:
 
-Syntax - it has to adhere to RF syntax or it won't even run
+* Syntax - it has to adhere to RF syntax or it won't even run
 
-Preference - the writer of the code will have some preferences on how to write things based on experience.
+2. Preference - the writer of the code will have some preferences on how to write things based on experience.
 
-usually implicit
+* usually implicit
 
-Code Conventions - Shared conventions within the team, saved in a place everyone can read up on them.
+* Code Conventions - Shared conventions within the team, saved in a place everyone can read up on them.
 
-How do we adhere to our code conventions
+3. How do we adhere to our code conventions
 
-Code reviews
+* Code reviews
 
-Linters like Robocop
+* Linters like Robocop
 
-bonus: Robocop in CI pipeline
+* bonus: Robocop in CI pipeline
 
-Tutorial Part
+# Tutorial Part
 
 Create some conventions (guided group activity)
 
