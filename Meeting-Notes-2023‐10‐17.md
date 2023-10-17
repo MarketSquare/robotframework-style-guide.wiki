@@ -45,6 +45,17 @@ Done.
 
 Work on Review:
 
+Release the complete parts of style guide to Guides Page (docusaurus?)
+How to contribute to style guide process
+Versioning of guide
+What are the expectation of the guide?
+Launch at Robocon for v1.0
+Wait 6 months - 1 year for feedback and tools update
+
+
+
+
+
 
 
 
