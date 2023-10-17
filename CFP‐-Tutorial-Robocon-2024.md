@@ -111,4 +111,32 @@ At the workshop, we also welcome discussions on what well-written
 Robot Framework code means, and will share a little secret how to become a contributor to the first (comprehensive) Style Guide for Robot 
 Framework. Everyone is welcome, from beginners to experts.
 
-Here, we should probably advice to bring their laptops too :computer: (edited) 
+Here, we should probably advice to bring their laptops too :computer: (edited)
+
+Taking into account Guido's list:
+
+Description (draft)
+
+Workshop will start with a general introduction, followed by a warm-up discussion in groups about the code quality, specifically in the 
+context of Robot Framework (~5+15 minutes minutes).
+
+Next, tools and resources to assist code writing will be introduced: Style Guide, robocop, robotidy (~30 minutes)
+
+Optional break (10 minutes)
+
+After the break, guided hands-on sessions will be held. The first hands-on session will include an exercise to convert a messy Robot Framework 
+code into a clean code with the help of the Style Guide, robocop and robotidy.
+
+(25 minutes)
+
+Reflection - opinions regarding the recommendations in the Style Guide, and default rules in the robocop/robotidy.
+
+(10 minutes)
+
+The last part of the workshop will be dedicated to coming up with own conventions:
+
+- Configuring settings in robocop and robotidy (demo ~10 minutes)
+
+- Contributing to common Style Guide and using it as a common reference (~10 minutes).
+
+Conclusion (~5 minutes) (edited) 
