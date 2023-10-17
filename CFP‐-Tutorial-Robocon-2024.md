@@ -64,7 +64,7 @@ _resources:_
 
 * robocop ruleset
 
-Check a bad example against these rules (guided group activity / demo)
+## Check a bad example against these rules (guided group activity / demo)
 
 code review
 
