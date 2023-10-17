@@ -6,7 +6,7 @@ Get Attendees start the discussion on code quality in their respective teams.
 
 Seniority is no requirement to start thinking and talking about code quality
 
-#Context
+# Context
 
 We all want to write maintainable TA code
 
@@ -14,7 +14,7 @@ Robotframework provides a lot of freedom which is awesome, but also provides for
 
 Many TA-engineers come from a background of functional testing and do not have a background in software development.
 
-#Story
+# Story
 
 Code Quality is maintained at different levels:
 
@@ -50,19 +50,19 @@ We focus on the second. (should we even mention the first?)
 
 # Tutorial Part
 
-Create some conventions (guided group activity)
+## Create some conventions (guided group activity)
 
-Line length
+* Line length
 
-Variable naming (local lowercase, other capitals)
+* Variable naming (local lowercase, other capitals)
 
-one or two more (like the line continuation on arguments)
+* one or two more (like the line continuation on arguments)
 
-resources:
+_resources:_
 
-style guide
+* style guide
 
-robocop ruleset
+* robocop ruleset
 
 Check a bad example against these rules (guided group activity / demo)
 
