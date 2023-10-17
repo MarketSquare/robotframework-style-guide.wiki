@@ -98,3 +98,17 @@ Conclusion
 
 To start working on code quality, you have to decide on conventions. To adhere to them there are tools that can be configured to help you. It 
 still needs human interaction and strictness in the team to adhere to it.
+
+Manana:
+
+Abstract (draft)
+
+How to organise your Robot Framework project? How to structure resource files? How to deal with very long lines? How to ...? Come and join 
+this tutorial to learn where to find answers on these questions.
+
+At the workshop, we also welcome discussions on what well-written
+
+Robot Framework code means, and will share a little secret how to become a contributor to the first (comprehensive) Style Guide for Robot 
+Framework. Everyone is welcome, from beginners to experts.
+
+Here, we should probably advice to bring their laptops too :computer: (edited) 
