@@ -14,16 +14,25 @@ Talk
 
 1. Review the process to bring together the initial content.
 
-> * How it began
+* How it began
 
-> * Start of the workgroup
+* Start of the workgroup
 
-> * Decisions on guide content (user guide, Robocop, Robotidy, folklore, etc ...)
+* Decisions on guide content (user guide, Robocop, Robotidy, folklore, etc ...)
 
-> * Where are we today?
+* Where are we today?
 
-2. 
+* Where do we want to go and who should be involved?
 
+2. Practical examples on adoption and implementation of the style guide:
+
+* Horzontal Spacing
+
+* Vertical spacing
+
+* Line continuation
+
+* etc...
 
 Goal Attendees will participate in discussions and provide/update content on the styleguide.
 
