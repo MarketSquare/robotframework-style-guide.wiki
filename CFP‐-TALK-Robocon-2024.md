@@ -13,10 +13,15 @@ Talk
 ## Description
 
 1. Review the process to bring together the initial content.
+
 > How it began
+
 > Start of the workgroup
+
 > Decisions on guide content (user guide, Robocop, Robotidy, folklore, etc ...)
+
 > Where are we today?
+
 2. 
 
 
