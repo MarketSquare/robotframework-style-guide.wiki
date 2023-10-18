@@ -1,3 +1,25 @@
+# Proposal Title
+
+**Robot Framework is ...**
+
+## Session Type
+
+Talk
+
+## Abstract
+
+2 years have past and the style guide workgroup can finally unveil the official Robot Framework style guide.
+
+## Description
+
+1. Review the process to bring together the initial content.
+> How it began
+> Start of the workgroup
+> Decisions on guide content (user guide, Robocop, Robotidy, folklore, etc ...)
+> Where are we today?
+2. 
+
+
 Goal Attendees will participate in discussions and provide/update content on the styleguide.
 
 Message The style guide is a community asset, the more we treat it as such, the more authority it will gain.
