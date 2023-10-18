@@ -46,6 +46,9 @@ Talk
 
 ### The style guide is a community asset, the more we treat it as such, the more authority it will gain.
 
+## Speakers
+
+Guido, Manana, Kelby
 
 
 
