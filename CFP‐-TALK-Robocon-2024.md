@@ -30,9 +30,13 @@ Talk
 
 * Vertical spacing
 
-* Line continuation
+> * Line continuation
 
-* etc...
+> * etc...
+
+3. What we need from the RF community
+
+*
 
 Goal Attendees will participate in discussions and provide/update content on the styleguide.
 
