@@ -26,9 +26,9 @@ Talk
 
 2. Practical examples on adoption and implementation of the style guide:
 
-* Horzontal Spacing
+> * Horzontal Spacing
 
-* Vertical spacing
+> * Vertical spacing
 
 > * Line continuation
 
@@ -36,49 +36,18 @@ Talk
 
 3. What we need from the RF community
 
-*
+* More discussion -> where? Slack channels join work group
 
-Goal Attendees will participate in discussions and provide/update content on the styleguide.
+* More PR's -> Check in ideas to the repo
 
-Message The style guide is a community asset, the more we treat it as such, the more authority it will gain.
+* More content -> which? Help us decide the direction of the next version
 
-Context
+4. Post talk message: Please attend the Tutorial for a hands on experience of using the style guide.
 
-Talk Kelby 2yrs ago : why doesn't RF has a style guide like pep8
+### The style guide is a community asset, the more we treat it as such, the more authority it will gain.
 
-...
 
-...
 
-Storyline
 
-How it started
 
-Start of the workgroup
-
-Decisions on where to start (greenfield / Rules Robocop/tidy)
-
-Where do we stand
-
-Horizontal spacing
-
-Vertical spacing
-
-Line continuation
-
-How we want to proceed
-
-More discussion -> where?
-
-More PR's -> where?
-
-More content -> which?
-
-Conclusion
-
-We need you all to make this a useful resource for everyone in the robotframework community.
-
-Post talk message
-
-Direct interested attendees to the tutorial
 
