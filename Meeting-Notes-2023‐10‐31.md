@@ -35,15 +35,11 @@ There is a difference between Tools (robocop/tidy) and the Style Guide:
 
 ## Open Work Time
 
-Work on Review:
+- Smooth out style-guide to guides deployments
+- Versioning 0.5b ... 0.10b
+- Powerpoints stored in OneDrive
+- Eventually publish branch, Manana wanted to review some text for line continuation
 
-- Release the complete parts of style guide to Guides Page (docusaurus?)
-- How to contribute to style guide process
-- Versioning of guide
-- What are the expectation of the guide?
-- Launch at Robocon for v1.0
-- Wait 6 months - 1 year for feedback and tools update
-- Stop Content dev to work on formatting and docusaurus style
 
 
 
