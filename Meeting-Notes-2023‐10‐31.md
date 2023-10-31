@@ -16,30 +16,22 @@ Done.
 
 ## Review Active issues and Status
 
-* Review progress with Robot Framework Board (October 17)
-* Kelby Still working on Variables, possibly found a bug in RF about attributes.
-* Adopt a style for the style guide (ongoing)
-* Workshop: Clean code and the Style Guide
-> * Submission deadline: 22nd October 2023 at 11:59 PM.
-> * Tie the release of style guide 1.0
-> * Talk (15-25 minutes)
-> > * Introduce the guide
-> > * call for volunteers from the community
-> > * bring in more participation
-> > * value add
-> > * offer opinions about style- channels in slack
-> > * Clean Code channel, use it!
-> * Tutorial (2 Hour) - How to use the style guide/ improve project's code readability
-> * Pull in Robotidy and Robocop devs? Mateusz & Bartlomiej for configuration questions.
-> * Coordinate who is going to be in Helsinki for Robocon
+* Kelby Still working on Variables...
+* Manana working on Templates
 
 ## Discuss issues for next meeting
 
-* Talk 
-[Talk](https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-TALK-Robocon-2024)
-
-* Tutorial
-[Tutorial](https://github.com/MarketSquare/robotframework-style-guide/wiki/CFP%E2%80%90-Tutorial-Robocon-2024)
+Notes From Guido:
+Some points:
+- Add a link to the style guide repo in the intro (How to contribute) so people can raise issues there.
+- Add a bit to the intro / basic guide :: Consistency is much more important than making the right choices
+- Don't be a userguide explaining why and how to use @ and & for example
+- Check whether guidelines are in line with Robocop/tidy
+- Check line continuation for consistency
+Note on the notion of giving more than one practices for one item (variable assignment with or without = )
+There is a difference between Tools (robocop/tidy) and the Style Guide:
+- A tool has to choose one default to run
+- The guide can give options to users to pick from
 
 ## Open Work Time
 
