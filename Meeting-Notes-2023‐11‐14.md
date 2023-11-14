@@ -21,33 +21,16 @@ Done.
 
 ## Discuss issues for next meeting
 
-Notes From Guido:
-Some points:
-- Add a link to the style guide repo in the intro (How to contribute) so people can raise issues there.
-- Add a bit to the intro / basic guide :: Consistency is much more important than making the right choices
-- Don't be a userguide explaining why and how to use @ and & for example
-- Check whether guidelines are in line with Robocop/tidy
-- Check line continuation for consistency
-Note on the notion of giving more than one practices for one item (variable assignment with or without = )
-There is a difference between Tools (robocop/tidy) and the Style Guide:
-- A tool has to choose one default to run
-- The guide can give options to users to pick from
+Guido and One Drive Access
+Develop work flow for repo (sub repo? sym linking)
+Upload Robocon PPT template
+Underscore debate
+Marketing in the channels
 
 ## Open Work Time
 
-- Smooth out style-guide to guides deployments
-- Versioning 0.5b ... 0.10b
-- Powerpoints stored in OneDrive
-- Eventually publish branch, Manana wanted to review some text for line continuation
-
-
-
-
-
-
-
-
-
+Reviewed beta and merged to  Guides of PR
+Merged back into own repo
 
 ## Close meeting
 
