@@ -23,10 +23,13 @@ Done.
 
 Develop work flow for repo (sub repo? sym linking)
 Upload Robocon PPT template
-Underscore debate
+Underscore debate (stakeholder vs developer)
 Marketing in the channels
 
 ## Open Work Time
+Review Typographical fixes and create PR to guides
+Released 0.5b
+
 
 
 ## Close meeting
