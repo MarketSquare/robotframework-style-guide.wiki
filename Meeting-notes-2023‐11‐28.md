@@ -29,6 +29,7 @@ Marketing in the channels
 ## Open Work Time
 Review Typographical fixes and create PR to guides
 Released 0.5b
+Worked on marketing verbiage.
 
 
 
