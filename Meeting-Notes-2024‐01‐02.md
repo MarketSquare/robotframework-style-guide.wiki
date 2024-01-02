@@ -27,13 +27,12 @@ Kelby
 
 
 ## Discuss issues for next meeting
-* Meet every Tuesday between now and Robocon
+* Meet every Tuesday between now and Robocon (9th, 16th, 23rd, 30th, Feb 6th- in person)
+* Create separate copies PP decks- next meeting will combine.
 
 
 ## Open Work Time
-* Presentation Time
-  * Kelby picks up the history
-  * Manana and Guido will come up with a list of examples to discuss
+* worked through initial outline of presentation (see oneDrive folder)
 
 ## Close meeting
 
