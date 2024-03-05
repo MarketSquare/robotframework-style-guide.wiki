@@ -27,7 +27,7 @@ Kelby
 ## Open Work Time
 * Closed PR Update release notes
 * review PR for fixing robocop links
-* Create issue for adding acceptance tests
+* Create issue for adding acceptance tests https://github.com/MarketSquare/robotframework-style-guide/issues/62
 
 
 ## Backlog (until after RBCN)
