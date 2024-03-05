@@ -17,15 +17,17 @@ Kelby
 ## Review Active issues and Status
 
 
-
 ## Discuss issues for next meeting
+* Review Tutorial submissions to find any solutions that look good:
+    https://docs.google.com/forms/d/1pAlh_rv36Iv5KE4AFeONF5fBoGB09DpfQMRJJ4qqYfs/edit#responses
 * Create PR for RF 7 syntax as a a tab option https://github.com/MarketSquare/robotframework-style-guide/issues/34
 * insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ...
 * contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
 
 ## Open Work Time
-- Closed PR Update release notes
-- review PR for fixing robocop links
+* Closed PR Update release notes
+* review PR for fixing robocop links
+* Create issue for adding acceptance tests
 
 
 ## Backlog (until after RBCN)
