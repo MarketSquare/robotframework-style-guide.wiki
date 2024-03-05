@@ -28,6 +28,7 @@ Kelby
 * Closed PR Update release notes
 * review PR for fixing robocop links
 * Create issue for adding acceptance tests https://github.com/MarketSquare/robotframework-style-guide/issues/62
+* reflect on tutorial- how to improve
 
 
 ## Backlog (until after RBCN)
