@@ -18,6 +18,7 @@ Kelby
 
 
 ## Discuss issues for next meeting
+* We should have a planning meeting during an open space day
 * Review Tutorial submissions to find any solutions that look good:
     https://docs.google.com/forms/d/1pAlh_rv36Iv5KE4AFeONF5fBoGB09DpfQMRJJ4qqYfs/edit#responses
 * Create PR for RF 7 syntax as a a tab option https://github.com/MarketSquare/robotframework-style-guide/issues/34
