@@ -26,7 +26,7 @@ Guido
 ## Discuss issues for next meeting
 
 * Develop work flow for repo
-  ** Finalize processflow (still needs refining) [processflow](https://github.com/MarketSquare/robotframework-style-guide/blob/main/process_docs/style-guide2guides.drawio)
+  * Finalize processflow (still needs refining) [processflow](https://github.com/MarketSquare/robotframework-style-guide/blob/main/process_docs/style-guide2guides.drawio)
 * **For Next Working Session**: Review Tutorial submissions to find any solutions that look good:
     https://docs.google.com/forms/d/1pAlh_rv36Iv5KE4AFeONF5fBoGB09DpfQMRJJ4qqYfs/edit#responses
 * We should have a planning meeting during an open space day (for prioritizing issues)
@@ -40,7 +40,7 @@ Guido
 * Develop work flow for repo
   ** Added processflow (still needs refining)
 
-## Backlog (until after RBCN)
+## Backlog
 * Marketing in the channels (ongoing)
 * Gnome with RF Branding (Miikka) 
 * Manana still working on Templates
