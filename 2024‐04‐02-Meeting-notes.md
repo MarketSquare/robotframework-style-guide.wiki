@@ -27,6 +27,7 @@ Guido
 
 * Develop work flow for repo
   * Finalize processflow (still needs refining) [processflow](https://github.com/MarketSquare/robotframework-style-guide/blob/main/process_docs/style-guide2guides.drawio)
+* Discuss labeling our issues
 * **For Next Working Session**: Review Tutorial submissions to find any solutions that look good:
     https://docs.google.com/forms/d/1pAlh_rv36Iv5KE4AFeONF5fBoGB09DpfQMRJJ4qqYfs/edit#responses
 * We should have a planning meeting during an open space day (for prioritizing issues)
@@ -34,6 +35,7 @@ Guido
   * May OpenSpace would be nice, its the 2nd birthday of the style-guide
 * insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ...
 * contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
+
 
 ## Open Work Time
 * Issue with trailing spaces in the list that is the legend for (...)
