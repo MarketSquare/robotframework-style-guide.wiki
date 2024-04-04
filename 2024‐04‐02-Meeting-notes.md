@@ -38,9 +38,11 @@ Guido
 
 
 ## Open Work Time
-* Issue with trailing spaces in the list that is the legend for (...)
+* Issue with trailing spaces in the list that is the legend for the example in vertical spacing
+  * Seems to be fixed in newer versions of docusaurus. Looks like the guides is using an older version of docusaurus.
+  * Question asked to Many what the plan is for updating docusaurus on the guides page.
 * Develop work flow for repo
-  ** Added processflow (still needs refining)
+  * Added processflow (still needs refining)
 
 ## Backlog
 * Marketing in the channels (ongoing)
