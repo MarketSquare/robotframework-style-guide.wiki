@@ -17,11 +17,11 @@ Kelby
 ## Review Active issues and Status
 
 * Issue with trailing spaces in the list that is the legend for the example in vertical spacing
+  * Issue with trailing spaces in the list that is the legend for (...)
   * Seems to be fixed in newer versions of docusaurus. Looks like the guides is using an older version of docusaurus.
   * Question asked to Many what the plan is for updating docusaurus on the guides page.
 * PR for RF 7 syntax as a a tab option https://github.com/MarketSquare/robotframework-style-guide/issues/34
   * With roadmap reviewed this can now be added as a PR (Kelby will pick this up)
-* Issue with trailing spaces in the list that is the legend for (...)
 * Develop work flow for repo (sub repo? sym linking)
   * submodules seems a good option, issue: all other files we have in the repo
   * Check out if `sparse checkout` will be of help of just checking out the guide relevant files
