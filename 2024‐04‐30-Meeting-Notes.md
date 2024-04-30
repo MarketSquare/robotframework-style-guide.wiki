@@ -44,6 +44,8 @@ Kelby
 Update Process flow
 
 ![style-guide2guides](https://github.com/MarketSquare/robotframework-style-guide/assets/30650086/7043f40d-ecc3-4e08-9862-51d310a9a9cf)
+* Issues live in style_guide repo with different statusses (open to released) which we can link to milestones. 
+* The styleguide.md lives in the guides repo where all "development" happens where the PRs are put in a release_branch (styleguide related releases)
 
 ## Backlog
 * Marketing in the channels (ongoing)
