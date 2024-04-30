@@ -41,7 +41,9 @@ Kelby
 
 
 ## Open Work Time
+Update Process flow
 
+![style-guide2guides](https://github.com/MarketSquare/robotframework-style-guide/assets/30650086/7043f40d-ecc3-4e08-9862-51d310a9a9cf)
 
 ## Backlog
 * Marketing in the channels (ongoing)
