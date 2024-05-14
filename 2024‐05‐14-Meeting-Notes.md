@@ -35,17 +35,16 @@ Kelby
 * Issues live in style_guide repo with different statuses (open to released) which we can link to milestones. 
 * The styleguide.md lives in the guides repo where all "development" happens where the PRs are put in a release_branch (styleguide related releases)
 
-
 ## Open Work Time
 Clean up wiki page items
 Removed Merged Branch from robotframeworkguides repo
-
+May OpenSpace not going to happen
 
 ## Backlog
 * Discuss labeling our issues
 * We should have a planning meeting during an open space day (for prioritizing issues)
   * First make sure we go over our issues (prepare for next meeting?)
-  * May OpenSpace would be nice, its the 2nd birthday of the style-guide
+  * June?? OpenSpace would be nice
 * insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ...
 * contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
 * **For Next Working Session**: Review Tutorial submissions to find any solutions that look good:
