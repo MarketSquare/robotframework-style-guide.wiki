@@ -4,7 +4,7 @@
 
 Present:
 
-Kelby, Guido, (Manana??)
+Kelby, Guido
 
 ## Elect a note taker
 
@@ -24,16 +24,12 @@ Kelby
 * PR for RF 7 syntax as a a tab option https://github.com/MarketSquare/robotframework-style-guide/issues/34
   * With roadmap reviewed this can now be added as a PR (Kelby will pick this up)
 * Develop work flow for repo
-  * Chose to handle workflow mostly in the robotframeworkguides repo
-
+  * Chose to handle workflow mostly in the robotframeworkguides repo [processflow](https://github.com/MarketSquare/robotframework-style-guide/blob/main/process_docs/style-guide2guides.drawio)
 
 ## Discuss issues for next meeting
 
-* Develop work flow for repo
-  * Finalize processflow (still needs refining) [processflow](https://github.com/MarketSquare/robotframework-style-guide/blob/main/process_docs/style-guide2guides.drawio)
-![style-guide2guides](https://github.com/MarketSquare/robotframework-style-guide/assets/30650086/7043f40d-ecc3-4e08-9862-51d310a9a9cf)
-* Issues live in style_guide repo with different statuses (open to released) which we can link to milestones. 
-* The styleguide.md lives in the guides repo where all "development" happens where the PRs are put in a release_branch (styleguide related releases)
+Feedback from board meeting (if any)
+Discuss any open issues (i.e. VAR syntax or Templates, etc...)
 
 ## Open Work Time
 Clean up wiki page items
