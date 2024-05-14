@@ -33,9 +33,9 @@ Kelby
 * contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
 
 ## Open Work Time
-Clean up wiki page items
-Removed Merged Branch from robotframeworkguides repo
-May OpenSpace not going to happen
+* Clean up wiki page items
+* Removed Merged Branch from robotframeworkguides repo
+* May OpenSpace not going to happen
 
 ## Backlog
 * Discuss labeling our issues
