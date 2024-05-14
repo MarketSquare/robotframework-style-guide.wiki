@@ -33,6 +33,7 @@ Kelby
 * Feedback from board meeting (if any)
 * Discuss any open issues (i.e. VAR syntax or Templates, etc...)
 * contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
+* Begin serious dicussion around [style guide rationale](https://github.com/MarketSquare/robotframework-style-guide/issues/40)
 
 ## Open Work Time
 * Clean up wiki page items
