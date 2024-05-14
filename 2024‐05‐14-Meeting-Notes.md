@@ -1,5 +1,7 @@
 # Meetings
 
+Next Meeting: 2024-05-28
+
 ## General Greeting
 
 Present:
