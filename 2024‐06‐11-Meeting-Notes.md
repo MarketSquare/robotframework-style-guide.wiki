@@ -1,6 +1,6 @@
 # Meetings
 
-Next Meeting: 2024-06-11
+Next Meeting: 2024-06-25
 
 ## General Greeting
 
