@@ -1,6 +1,6 @@
 # Meetings
 
-Next Meeting: 2021-08-06
+Next Meeting: 2024-08-06
 
 No Meetings in July
 
