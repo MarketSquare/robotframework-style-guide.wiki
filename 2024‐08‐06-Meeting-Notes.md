@@ -25,8 +25,6 @@ Kelby
 
 ## Discuss issues for next meeting
 
-TBD
-
 ## Open Work Time
 
 ## Backlog
