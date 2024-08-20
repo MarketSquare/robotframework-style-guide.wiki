@@ -1,6 +1,6 @@
 # Meetings
 
-Next Meeting: 2024-08-20
+Next Meeting: 2024-09-03
 
 ## General Greeting
 
@@ -18,16 +18,17 @@ Kelby
 
 ## Review Active issues and Status
 
-* PR open for Templates: https://github.com/MarketSquare/robotframeworkguides/pull/60 (should not interfere with docusaurus upgrade PR)
-
-* Trailing Spacing Issues with current version of Docusaurus
-  * There is an open PR in robotframeworkguides to upgrade Docusaurus- Waiting on Many...
+* There is an open PR in robotframeworkguides to upgrade Docusaurus- Waiting on Many...
 
 ## Discuss issues for next meeting
 
-TBD
+* Numbering sections / organization of sections / alignment with robotidy & robocop
+* Dialect between Business and Technical styles
 
 ## Open Work Time
+
+* Merged [Updated Syntax](https://github.com/MarketSquare/robotframeworkguides/pull/62)
+* Reviewed PR open for Templates: https://github.com/MarketSquare/robotframeworkguides/pull/60 (should not interfere with docusaurus upgrade PR) - Mostly good; maybe some things should be moved to https://docs.robotframework.org/docs/testcase_styles/datadriven
 
 ## Backlog
 
