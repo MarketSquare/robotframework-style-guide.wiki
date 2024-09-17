@@ -19,19 +19,20 @@ Guido
 ## Review Active issues and Status
 
 - [#24](https://github.com/MarketSquare/robotframework-style-guide/issues/24) being worked on in **MERGED** [PR60](https://github.com/MarketSquare/robotframeworkguides/pull/60). Just needs to be merged back into style-guide-repo
-- Discuss labeling our issues and make sure all issues are properly described.
 - [#42](https://github.com/MarketSquare/robotframework-style-guide/issues/42) Contribution.md needs to be picked up 
 - [#]() Numbering sections / organization of sections / alignment with robotidy & robocop
 - [#40](https://github.com/MarketSquare/robotframework-style-guide/issues/40) Style guide rationale needs to be worked on, but is blocked by [#] for now.
-- Discussed to drop this idee: _insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ..._ 
-   - Most content is in there, just clarification and structuring needs to be done.
+- Make sure all issues are properly described.
 
 
 ## Discuss issues for next meeting
+- Discuss labeling our issues.
 
 
 ## Open Work Time
-
+- Discussed to drop this idee: _insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ..._ 
+   - Most content is in there, just clarification and structuring needs to be done.
+- Discussed maybe moving our stuff over to guides repo. **ACTION**: write proposal to board/many to merge our issues and code to the guides repo.
 
 ## Backlog
 - [#56](https://github.com/MarketSquare/robotframework-style-guide/issues/56) Dialect between Business and Technical styles
