@@ -18,9 +18,14 @@ Guido
 
 ## Review Active issues and Status
 
-- **Merged** [#24](https://github.com/MarketSquare/robotframework-style-guide/issues/24) being worked on in [PR60](https://github.com/MarketSquare/robotframeworkguides/pull/60)
-- Numbering sections / organization of sections / alignment with robotidy & robocop
-- Dialect between Business and Technical styles
+- [#24](https://github.com/MarketSquare/robotframework-style-guide/issues/24) being worked on in **MERGED** [PR60](https://github.com/MarketSquare/robotframeworkguides/pull/60). Just needs to be merged back into style-guide-repo
+- Discuss labeling our issues and make sure all issues are properly described.
+- [#42](https://github.com/MarketSquare/robotframework-style-guide/issues/42) Contribution.md needs to be picked up 
+- [#]() Numbering sections / organization of sections / alignment with robotidy & robocop
+- [#40](https://github.com/MarketSquare/robotframework-style-guide/issues/40) Style guide rationale needs to be worked on, but is blocked by [#] for now.
+- Discussed to drop this idee: _insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ..._ 
+   - Most content is in there, just clarification and structuring needs to be done.
+
 
 ## Discuss issues for next meeting
 
@@ -29,14 +34,10 @@ Guido
 
 
 ## Backlog
-
-* contribution rules https://github.com/MarketSquare/robotframework-style-guide/issues/42
-* Begin serious discussion around [style guide rationale](https://github.com/MarketSquare/robotframework-style-guide/issues/40)
-* Discuss labeling our issues
+- [#56](https://github.com/MarketSquare/robotframework-style-guide/issues/56) Dialect between Business and Technical styles
 * We should have a planning meeting during an open space day (for prioritizing issues)
   * First make sure we go over our issues (prepare for next meeting?)
   * OpenSpace would be nice
-* insert TODO for subjects that have yet to be done in the style guide, links to issues, etc ...
 
 ### Robocon 2024 Backlog items
 
