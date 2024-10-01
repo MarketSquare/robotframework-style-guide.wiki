@@ -25,8 +25,8 @@ Kelby
 
 ## Discuss issues for next meeting
 - Label Issues with Style-guide by next meeting for porting over to guides repo
-- Close issues we do not want (communicated through channel)
-- Work through Navigate topic: also use slack to come up with bullet point ideas.
+- Add comments to issues we feel should be closed.
+- Navigate topics: also use slack to come up with bullet point ideas.
 
 
 ## Open Work Time
