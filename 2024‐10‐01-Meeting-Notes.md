@@ -31,6 +31,7 @@ Kelby
 
 ## Open Work Time
 - Discussion of Presentation for Navigate.
+- Begin working though issues and closing ooutdated or non-relevant issues.
 
 ## Backlog
 - [#56](https://github.com/MarketSquare/robotframework-style-guide/issues/56) Dialect between Business and Technical styles
