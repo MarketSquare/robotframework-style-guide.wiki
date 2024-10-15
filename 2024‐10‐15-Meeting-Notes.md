@@ -21,7 +21,7 @@ Guido
 - DONE Add comments to issues we feel should be closed.
 
 - TODO [#42](https://github.com/MarketSquare/robotframework-style-guide/issues/42) Contribution.md needs to be picked up 
-- TODO [#]() Numbering sections / organization of sections / alignment with robotidy & robocop
+- TODO [#69](https://github.com/MarketSquare/robotframework-style-guide/issues/69) Numbering sections / organization of sections / alignment with robotidy & robocop
 - TODO [#40](https://github.com/MarketSquare/robotframework-style-guide/issues/40) Style guide rationale needs to be worked on, but is blocked by [#] for now.
 
 ## Discuss issues for next meeting
